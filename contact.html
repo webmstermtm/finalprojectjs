@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact – TravelBloom</title>
+<style>
+    body { font-family: Arial, sans-serif; margin: 0; }
+    nav { background: #004466; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; color: white; }
+    nav ul { display: flex; list-style: none; margin: 0; padding: 0; }
+    nav ul li { margin-left: 20px; }
+    nav ul li a { color: white; text-decoration: none; font-weight: bold; }
+    .container { padding: 20px; max-width: 600px; margin: auto; }
+    form { display: flex; flex-direction: column; }
+    input, textarea { margin-bottom: 10px; padding: 10px; font-size: 1rem; }
+    button { padding: 10px; background: #0077aa; color: white; border: none; cursor: pointer; }
+</style>
+</head>
+<body>
+<nav>
+    <div class="logo">TravelBloom</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+</nav>
+<div class="container">
+    <h1>Contact Us</h1>
+    <form action="mailto:youremail@example.com" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Email</button>
+    </form>
+</div>
+</body>
+</html>

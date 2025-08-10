@@ -3,135 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TravelBloom</title>
+    <title>TravelBloom – Explore the World</title>
     <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-        }
-        /* Navigation Bar */
-        nav {
-            background: #004466;
-            padding: 10px 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            color: white;
-        }
-        nav ul {
-            display: flex;
-            list-style: none;
-            margin: 0;
-            padding: 0;
-        }
-        nav ul li {
-            margin-left: 20px;
-        }
-        nav ul li a {
-            color: white;
-            text-decoration: none;
-            font-weight: bold;
-        }
-        /* Search Bar */
-        .search-bar {
-            margin: 10px auto;
-            text-align: center;
-        }
-        .search-bar input {
-            padding: 8px;
-            width: 250px;
-        }
-        .search-bar button {
-            padding: 8px 12px;
-            background: #0077aa;
-            color: white;
-            border: none;
-            cursor: pointer;
-        }
-        /* Hero Section */
-        .hero {
-            background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center/cover;
-            height: 80vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            color: white;
-            text-align: center;
-            padding: 0 20px;
-        }
-        .hero h1 {
-            font-size: 3rem;
-            margin: 0;
-        }
-        .hero p {
-            max-width: 600px;
-            margin: 20px 0;
-        }
-        .hero button {
-            padding: 12px 20px;
-            font-size: 1rem;
-            background: #ff6600;
-            border: none;
-            cursor: pointer;
-            color: white;
-            border-radius: 5px;
-        }
-        /* Social Links */
-        .social {
-            margin-top: 20px;
-        }
-        .social a {
-            color: white;
-            margin: 0 10px;
-            font-size: 1.2rem;
-            text-decoration: none;
-        }
-        /* Popup */
-        .popup {
-            display: none;
-            position: fixed;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            background: rgba(0,0,0,0.7);
-            justify-content: center;
-            align-items: center;
-        }
-        .popup-content {
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            width: 80%;
-            max-width: 600px;
-            text-align: center;
-        }
-        .popup-content h2 {
-            margin-top: 0;
-        }
-        .destinations {
-            display: flex;
-            justify-content: space-around;
-            flex-wrap: wrap;
-            margin-top: 20px;
-        }
-        .destination {
-            width: 150px;
-            margin: 10px;
-            cursor: pointer;
-        }
-        .destination img {
-            width: 100%;
-            border-radius: 8px;
-        }
-        .close-btn {
-            background: red;
-            color: white;
-            padding: 5px 10px;
-            border: none;
-            float: right;
-            cursor: pointer;
-            border-radius: 5px;
-        }
+        body { margin: 0; font-family: Arial, sans-serif; }
+        nav { background: #004466; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; color: white; }
+        nav ul { display: flex; list-style: none; margin: 0; padding: 0; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: bold; }
+        .search-bar { margin: 10px auto; text-align: center; }
+        .search-bar input { padding: 8px; width: 250px; }
+        .search-bar button { padding: 8px 12px; background: #0077aa; color: white; border: none; cursor: pointer; }
+        .hero { background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center/cover; height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; padding: 0 20px; }
+        .hero h1 { font-size: 3rem; margin: 0; }
+        .hero p { max-width: 600px; margin: 20px 0; }
+        .hero button { padding: 12px 20px; font-size: 1rem; background: #ff6600; border: none; cursor: pointer; color: white; border-radius: 5px; }
+        .social { margin-top: 20px; }
+        .social a { color: white; margin: 0 10px; font-size: 1.2rem; text-decoration: none; }
+        .popup { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); justify-content: center; align-items: center; }
+        .popup-content { background: white; padding: 20px; border-radius: 10px; width: 80%; max-width: 600px; text-align: center; }
+        .popup-content h2 { margin-top: 0; }
+        .destinations { display: flex; justify-content: space-around; flex-wrap: wrap; margin-top: 20px; }
+        .destination { width: 150px; margin: 10px; cursor: pointer; }
+        .destination img { width: 100%; border-radius: 8px; }
+        .close-btn { background: red; color: white; padding: 5px 10px; border: none; float: right; cursor: pointer; border-radius: 5px; }
+        #results { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 20px; }
+        .result-card { width: 200px; margin: 10px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; text-align: center; }
+        .result-card img { width: 100%; height: 130px; object-fit: cover; }
+        .result-card p { margin: 0; padding: 8px; }
     </style>
 </head>
 <body>
@@ -139,9 +37,9 @@
     <nav>
         <div class="logo">TravelBloom</div>
         <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About Us</a></li>
-            <li><a href="#">Contact Us</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
         </ul>
     </nav>
 
@@ -150,6 +48,8 @@
         <input type="text" id="searchInput" placeholder="Search destinations...">
         <button onclick="searchDestination()">Search</button>
     </div>
+
+    <div id="results"></div>
 
     <!-- Hero Section -->
     <div class="hero">
@@ -170,7 +70,7 @@
             <h2>Select Your Destination</h2>
             <div class="destinations">
                 <div class="destination">
-                    <img src="https://www.freepik.com/free-photo/statue-liberty-new-york-city-skyline-usa_10480176.htm#fromView=search&page=1&position=1&uuid=ea46fd27-bebf-4f8c-89a4-1fb74089d5a5&query=usa" alt="USA">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Grand_canyon_horseshoe_bend.jpg/640px-Grand_canyon_horseshoe_bend.jpg" alt="USA">
                     <p>USA</p>
                 </div>
                 <div class="destination">
@@ -188,22 +88,45 @@
     <script>
         const popup = document.getElementById('popup');
         const bookBtn = document.getElementById('bookBtn');
+        const results = document.getElementById('results');
 
-        bookBtn.addEventListener('click', () => {
-            popup.style.display = 'flex';
-        });
-
-        function closePopup() {
-            popup.style.display = 'none';
-        }
+        bookBtn.addEventListener('click', () => { popup.style.display = 'flex'; });
+        function closePopup() { popup.style.display = 'none'; }
 
         function searchDestination() {
-            const query = document.getElementById('searchInput').value;
-            if(query.trim() === '') {
-                alert('Please enter a destination or keyword.');
-            } else {
-                alert('Searching for: ' + query);
-            }
+            const query = document.getElementById('searchInput').value.toLowerCase();
+            results.innerHTML = '';
+
+            const data = {
+                beach: [
+                    {name: "Copacabana Beach, Brazil", img: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Praia_de_Copacabana_-_Rio_de_Janeiro%2C_Brasil.jpg"},
+                    {name: "Bondi Beach, Australia", img: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bondi_Beach.jpg"}
+                ],
+                temple: [
+                    {name: "Angkor Wat, Cambodia", img: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Angkor_Wat_temple.jpg"},
+                    {name: "Temple of Heaven, China", img: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Temple_of_Heaven_-_Hall_of_Prayer_for_Good_Harvest.jpg"}
+                ],
+                country: [
+                    {name: "Japan", img: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Mount_Fuji_from_Hotel_Mt_Fuji_1995-3-21.jpg"},
+                    {name: "Italy", img: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg"}
+                ]
+            };
+
+            if(query.includes("beach")) showResults(data.beach);
+            else if(query.includes("temple")) showResults(data.temple);
+            else if(query.includes("country")) showResults(data.country);
+            else alert("No recommendations found for: " + query);
+        }
+
+        function showResults(list) {
+            list.forEach(item => {
+                results.innerHTML += `
+                    <div class="result-card">
+                        <img src="${item.img}" alt="${item.name}">
+                        <p>${item.name}</p>
+                    </div>
+                `;
+            });
         }
     </script>
 </body>
